@@ -2987,7 +2987,7 @@
                 "active_storage": 0,
                 "dead_storage": 2.0,
                 "inflow": 0,
-                "outflow": 0.002,
+                "outflow": 0,
                 "date": "2026-12-11"
             }
         },
@@ -3056,7 +3056,7 @@
                 "active_storage": 0,
                 "dead_storage": 1.47,
                 "inflow": 0.001,
-                "outflow": 0.011,
+                "outflow": 0,
                 "date": "2026-12-11"
             }
         },
@@ -3142,14 +3142,14 @@
                 "id": "rsv521",
                 "name": "อ่างเก็บน้ำห้วยน้ำทบ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 8.047,
-                "percent_storage": 101.76,
+                "capacity": 7.908,
+                "volume": 8.038,
+                "percent_storage": 101.64,
                 "active_storage": 0,
                 "dead_storage": 0.36,
-                "inflow": 0.799,
-                "outflow": 0.787,
-                "date": "2026-12-10"
+                "inflow": 0.717,
+                "outflow": 0.722,
+                "date": "2026-12-11"
             }
         },
         {
