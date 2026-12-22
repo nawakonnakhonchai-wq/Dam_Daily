@@ -2453,12 +2453,12 @@
                 "name": "อ่างเก็บน้ำแม่มาน",
                 "region": "ภาคเหนือ",
                 "capacity": 18.75,
-                "volume": 13.845,
-                "percent_storage": 73.84,
+                "volume": 13.646,
+                "percent_storage": 72.78,
                 "active_storage": 0,
                 "dead_storage": 4.25,
-                "inflow": 0.492,
-                "outflow": 0.717,
+                "inflow": 0.484,
+                "outflow": 0.683,
                 "date": "2026-12-22"
             }
         },
@@ -2475,12 +2475,12 @@
                 "id": "rsv59",
                 "name": "อ่างเก็บน้ำแม่สอง",
                 "region": "ภาคเหนือ",
-                "capacity": 65.802,
-                "volume": 63.282,
-                "percent_storage": 96.17,
+                "capacity": 65.797,
+                "volume": 63.422,
+                "percent_storage": 96.39,
                 "active_storage": 0,
                 "dead_storage": 6.0,
-                "inflow": 0,
+                "inflow": 0.361,
                 "outflow": 0.221,
                 "date": "2026-12-22"
             }
@@ -2498,12 +2498,12 @@
                 "id": "rsv60",
                 "name": "อ่างเก็บน้ำแม่ถาง",
                 "region": "ภาคเหนือ",
-                "capacity": 30.619,
-                "volume": 17.165,
-                "percent_storage": 56.06,
+                "capacity": 30.618,
+                "volume": 17.195,
+                "percent_storage": 56.16,
                 "active_storage": 0,
                 "dead_storage": 2.0,
-                "inflow": 0.015,
+                "inflow": 0.03,
                 "outflow": 0,
                 "date": "2026-12-22"
             }
@@ -2526,7 +2526,7 @@
                 "percent_storage": 94.85,
                 "active_storage": 0,
                 "dead_storage": 0.25,
-                "inflow": 0.031,
+                "inflow": 0,
                 "outflow": 0,
                 "date": "2026-12-22"
             }
@@ -2545,12 +2545,12 @@
                 "name": "อ่างเก็บน้ำแม่สาย",
                 "region": "ภาคเหนือ",
                 "capacity": 10.5,
-                "volume": 10.31,
-                "percent_storage": 98.19,
+                "volume": 10.254,
+                "percent_storage": 97.66,
                 "active_storage": 0,
                 "dead_storage": 1.4,
-                "inflow": 0,
-                "outflow": 0.008,
+                "inflow": 0.062,
+                "outflow": 0.118,
                 "date": "2026-12-22"
             }
         },
