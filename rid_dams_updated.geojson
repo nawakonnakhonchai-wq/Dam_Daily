@@ -7144,12 +7144,12 @@
                 "id": "rsv288",
                 "name": "อ่างเก็บน้ำลำสำลาย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 42.005,
-                "volume": 18.209,
-                "percent_storage": 43.35,
+                "capacity": 42.004,
+                "volume": 18.129,
+                "percent_storage": 43.16,
                 "active_storage": 0,
                 "dead_storage": 2.0,
-                "inflow": 0.024,
+                "inflow": 0,
                 "outflow": 0,
                 "date": "2026-12-27"
             }
