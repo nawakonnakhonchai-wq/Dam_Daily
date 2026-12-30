@@ -819,14 +819,14 @@
                 "id": "rsv01",
                 "name": "อ่างเก็บน้ำห้วยแม่ออน",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 3.591,
-                "percent_storage": 79.27,
+                "capacity": 4.53,
+                "volume": 3.585,
+                "percent_storage": 79.14,
                 "active_storage": 0,
                 "dead_storage": 0.8,
-                "inflow": 0.004,
-                "outflow": 0.004,
-                "date": "2026-12-29"
+                "inflow": 0.003,
+                "outflow": 0.008,
+                "date": "2026-12-30"
             }
         },
         {
@@ -842,14 +842,14 @@
                 "id": "rsv02",
                 "name": "อ่างเก็บน้ำแม่จอกหลวง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 1.1,
                 "volume": 1.027,
                 "percent_storage": 93.36,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -865,14 +865,14 @@
                 "id": "rsv03",
                 "name": "อ่างเก็บน้ำห้วยมะนาว",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 4.3,
                 "volume": 3.609,
                 "percent_storage": 83.93,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -888,14 +888,14 @@
                 "id": "rsv04",
                 "name": "อ่างเก็บน้ำห้วยโป่งจ้อ",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 2.772,
                 "volume": 1.823,
                 "percent_storage": 65.76,
                 "active_storage": 0,
                 "dead_storage": 0.05,
-                "inflow": 0.021,
-                "outflow": 0.028,
-                "date": "2026-12-29"
+                "inflow": 0,
+                "outflow": 0,
+                "date": "2026-12-30"
             }
         },
         {
@@ -911,14 +911,14 @@
                 "id": "rsv05",
                 "name": "อ่างเก็บน้ำแม่ตูบ",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 38.997,
                 "volume": 26.296,
                 "percent_storage": 67.43,
                 "active_storage": 0,
                 "dead_storage": 0.5,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -934,14 +934,14 @@
                 "id": "rsv06",
                 "name": "อ่างเก็บน้ำแม่โก๋น",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 4.86,
-                "percent_storage": 87.88,
+                "capacity": 5.53,
+                "volume": 4.871,
+                "percent_storage": 88.08,
                 "active_storage": 0,
                 "dead_storage": 0.32,
-                "inflow": 0.023,
+                "inflow": 0.024,
                 "outflow": 0.013,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -957,14 +957,14 @@
                 "id": "rsv07",
                 "name": "อ่างเก็บน้ำห้วยเดื่อ",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 4.246,
-                "percent_storage": 99.3,
+                "capacity": 4.276,
+                "volume": 4.239,
+                "percent_storage": 99.13,
                 "active_storage": 0,
                 "dead_storage": 0.283,
-                "inflow": 0,
+                "inflow": 0.001,
                 "outflow": 0.008,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -980,14 +980,14 @@
                 "id": "rsv08",
                 "name": "อ่างเก็บน้ำแม่แหลงหลวง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 2.5,
-                "percent_storage": 68.66,
+                "capacity": 3.641,
+                "volume": 2.504,
+                "percent_storage": 68.77,
                 "active_storage": 0,
                 "dead_storage": 0.127,
                 "inflow": 0.013,
                 "outflow": 0.009,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -1003,14 +1003,14 @@
                 "id": "rsv09",
                 "name": "อ่างเก็บน้ำแม่ข้อน",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 3.995,
-                "percent_storage": 97.92,
+                "capacity": 4.08,
+                "volume": 4.004,
+                "percent_storage": 98.14,
                 "active_storage": 0,
                 "dead_storage": 0.35,
-                "inflow": 0,
+                "inflow": 0.009,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -1026,14 +1026,14 @@
                 "id": "rsv10",
                 "name": "อ่างเก็บน้ำสันหนอง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 1.827,
-                "percent_storage": 126.0,
+                "capacity": 1.45,
+                "volume": 1.365,
+                "percent_storage": 94.14,
                 "active_storage": 0,
                 "dead_storage": 0.35,
                 "inflow": 0.044,
                 "outflow": 0.052,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -1049,14 +1049,14 @@
                 "id": "rsv11",
                 "name": "อ่างเก็บน้ำแม่ทะลบหลวง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 15.268,
-                "percent_storage": 99.79,
+                "capacity": 15.3,
+                "volume": 15.176,
+                "percent_storage": 99.19,
                 "active_storage": 0,
                 "dead_storage": 2.3,
-                "inflow": 0.003,
-                "outflow": 0.126,
-                "date": "2026-12-29"
+                "inflow": 0.004,
+                "outflow": 0.096,
+                "date": "2026-12-30"
             }
         },
         {
@@ -1072,14 +1072,14 @@
                 "id": "rsv531",
                 "name": "อ่างเก็บน้ำ แม่สะลวม",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
-                "volume": 14.19,
-                "percent_storage": 87.38,
+                "capacity": 16.24,
+                "volume": 14.135,
+                "percent_storage": 87.04,
                 "active_storage": 0,
                 "dead_storage": 0.55,
-                "inflow": 0.024,
+                "inflow": 0.012,
                 "outflow": 0.067,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2360,14 +2360,14 @@
                 "id": "rsv56",
                 "name": "อ่างเก็บน้ำห้วยป่าบง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 1.4,
                 "volume": 0.504,
                 "percent_storage": 36.0,
                 "active_storage": 0,
                 "dead_storage": 0.02,
                 "inflow": 0,
                 "outflow": 0.002,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2383,14 +2383,14 @@
                 "id": "rsv57",
                 "name": "อ่างเก็บน้ำคลองน้ำไหล",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 38.498,
                 "volume": 36.2,
                 "percent_storage": 94.03,
                 "active_storage": 0,
                 "dead_storage": 0.75,
                 "inflow": 0,
                 "outflow": 0.09,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2406,14 +2406,14 @@
                 "id": "rsv511",
                 "name": "อ่างเก็บน้ำคลองไพร",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 14.359,
                 "volume": 13.52,
                 "percent_storage": 94.16,
                 "active_storage": 0,
                 "dead_storage": 0.031,
                 "inflow": 0,
                 "outflow": 0.014,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2429,14 +2429,14 @@
                 "id": "rsv554",
                 "name": "อ่างเก็บน้ำ คลองน้ำขาว",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 11.22,
                 "volume": 8.247,
                 "percent_storage": 73.5,
                 "active_storage": 0,
                 "dead_storage": 0.178,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2452,14 +2452,14 @@
                 "id": "rsv58",
                 "name": "อ่างเก็บน้ำแม่มาน",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 18.749,
                 "volume": 12.498,
                 "percent_storage": 66.66,
                 "active_storage": 0,
                 "dead_storage": 4.25,
                 "inflow": 0.287,
                 "outflow": 0.427,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2475,14 +2475,14 @@
                 "id": "rsv59",
                 "name": "อ่างเก็บน้ำแม่สอง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 65.798,
                 "volume": 61.218,
                 "percent_storage": 93.04,
                 "active_storage": 0,
                 "dead_storage": 6.0,
                 "inflow": 0,
                 "outflow": 0.122,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2498,14 +2498,14 @@
                 "id": "rsv60",
                 "name": "อ่างเก็บน้ำแม่ถาง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 30.619,
                 "volume": 17.3,
                 "percent_storage": 56.5,
                 "active_storage": 0,
                 "dead_storage": 2.0,
                 "inflow": 0.03,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2521,14 +2521,14 @@
                 "id": "rsv61",
                 "name": "อ่างเก็บน้ำแม่คำปอง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 6.76,
                 "volume": 6.442,
                 "percent_storage": 95.3,
                 "active_storage": 0,
                 "dead_storage": 0.25,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2544,14 +2544,14 @@
                 "id": "rsv464",
                 "name": "อ่างเก็บน้ำแม่สาย",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 10.5,
                 "volume": 9.993,
                 "percent_storage": 95.17,
                 "active_storage": 0,
                 "dead_storage": 1.4,
                 "inflow": 0.043,
                 "outflow": 0.083,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2866,9 +2866,9 @@
                 "id": "rsv485",
                 "name": "อ่างเก็บน้ำคลองโพธิ์",
                 "region": "ภาคเหนือ",
-                "capacity": 86.056,
-                "volume": 69.852,
-                "percent_storage": 81.17,
+                "capacity": 86.065,
+                "volume": 69.85,
+                "percent_storage": 81.16,
                 "active_storage": 0,
                 "dead_storage": 6.0,
                 "inflow": 0,
@@ -2889,14 +2889,14 @@
                 "id": "rsv519",
                 "name": "อ่างเก็บน้ำห้วยน้ำคับ",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 1.315,
                 "volume": 1.324,
                 "percent_storage": 100.68,
                 "active_storage": 0,
                 "dead_storage": 0.246,
                 "inflow": 0.002,
                 "outflow": 0.002,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -2912,14 +2912,14 @@
                 "id": "rsv520",
                 "name": "อ่างเก็บน้ำห้วยน้ำจวง",
                 "region": "ภาคเหนือ",
-                "capacity": 0,
+                "capacity": 1.6,
                 "volume": 1.612,
                 "percent_storage": 100.75,
                 "active_storage": 0,
                 "dead_storage": 0.11,
                 "inflow": 0.002,
                 "outflow": 0.002,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4131,14 +4131,14 @@
                 "id": "rsv465",
                 "name": "อ่างเก็บน้ำลำพันชาด",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 39.632,
-                "percent_storage": 74.08,
+                "capacity": 53.497,
+                "volume": 39.556,
+                "percent_storage": 73.94,
                 "active_storage": 0,
                 "dead_storage": 5.882,
-                "inflow": 0.035,
+                "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4154,14 +4154,14 @@
                 "id": "rsv466",
                 "name": "อ่างเก็บน้ำลำพันชาดน้อย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.462,
-                "percent_storage": 76.95,
+                "capacity": 1.9,
+                "volume": 1.454,
+                "percent_storage": 76.53,
                 "active_storage": 0,
                 "dead_storage": 0.14,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4177,14 +4177,14 @@
                 "id": "rsv513",
                 "name": "อ่างเก็บน้ำห้วยตะคลองใหญ่",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 5.3,
-                "percent_storage": 63.1,
+                "capacity": 8.4,
+                "volume": 5.04,
+                "percent_storage": 60.0,
                 "active_storage": 0,
                 "dead_storage": 0.3,
                 "inflow": 0,
-                "outflow": 0.026,
-                "date": "2026-12-29"
+                "outflow": 0,
+                "date": "2026-12-30"
             }
         },
         {
@@ -4200,14 +4200,14 @@
                 "id": "rsv514",
                 "name": "อ่างเก็บน้ำห้วยน้ำม้า",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 4.269,
-                "percent_storage": 79.06,
+                "capacity": 5.4,
+                "volume": 4.258,
+                "percent_storage": 78.85,
                 "active_storage": 0,
                 "dead_storage": 0.28,
-                "inflow": 0.063,
+                "inflow": 0.065,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4269,14 +4269,14 @@
                 "id": "rsv150",
                 "name": "อ่างเก็บน้ำห้วยส้มป่อย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 7.647,
                 "volume": 5.205,
                 "percent_storage": 68.07,
                 "active_storage": 0,
                 "dead_storage": 0.6,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4292,14 +4292,14 @@
                 "id": "rsv151",
                 "name": "อ่างเก็บน้ำลำช่อระกา",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.63,
-                "percent_storage": 15.81,
+                "capacity": 10.311,
+                "volume": 1.49,
+                "percent_storage": 14.45,
                 "active_storage": 0,
                 "dead_storage": 1.033,
-                "inflow": 0.002,
-                "outflow": 0.022,
-                "date": "2026-12-29"
+                "inflow": 0,
+                "outflow": 0.054,
+                "date": "2026-12-30"
             }
         },
         {
@@ -4338,14 +4338,14 @@
                 "id": "rsv153",
                 "name": "อ่างเก็บน้ำลำคันฉู",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 46.271,
-                "percent_storage": 108.62,
+                "capacity": 42.599,
+                "volume": 46.13,
+                "percent_storage": 108.29,
                 "active_storage": 0,
                 "dead_storage": 3.3,
                 "inflow": 0,
                 "outflow": 0.101,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4361,14 +4361,14 @@
                 "id": "rsv154",
                 "name": "อ่างเก็บน้ำบ้านเพชร",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 14.925,
-                "percent_storage": 75.86,
+                "capacity": 19.674,
+                "volume": 14.775,
+                "percent_storage": 75.1,
                 "active_storage": 0,
                 "dead_storage": 3.0,
                 "inflow": 0,
-                "outflow": 0,
-                "date": "2026-12-29"
+                "outflow": 0.06,
+                "date": "2026-12-30"
             }
         },
         {
@@ -4384,14 +4384,14 @@
                 "id": "rsv155",
                 "name": "อ่างเก็บน้ำห้วยทราย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 10.151,
-                "percent_storage": 98.55,
+                "capacity": 10.3,
+                "volume": 10.129,
+                "percent_storage": 98.34,
                 "active_storage": 0,
                 "dead_storage": 1.5,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4407,14 +4407,14 @@
                 "id": "rsv539",
                 "name": "อ่างเก็บน้ำ โปร่งขุนเพชร",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 35.496,
-                "percent_storage": 81.23,
+                "capacity": 43.697,
+                "volume": 35.408,
+                "percent_storage": 81.03,
                 "active_storage": 0,
                 "dead_storage": 1.04,
                 "inflow": 0.058,
                 "outflow": 0.12,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4430,14 +4430,14 @@
                 "id": "rsv544",
                 "name": "อ่างเก็บน้ำ บึงระเหว",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 7.7,
                 "volume": 7.79,
                 "percent_storage": 101.17,
                 "active_storage": 0,
                 "dead_storage": 0.5,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4453,14 +4453,14 @@
                 "id": "rsv545",
                 "name": "อ่างเก็บน้ำ บึงละหาน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 25.0,
                 "volume": 15.0,
                 "percent_storage": 60.0,
                 "active_storage": 0,
                 "dead_storage": 7.5,
                 "inflow": 0,
-                "outflow": 0.2,
-                "date": "2026-12-29"
+                "outflow": 0,
+                "date": "2026-12-30"
             }
         },
         {
@@ -4476,14 +4476,14 @@
                 "id": "rsv548",
                 "name": "อ่างเก็บน้ำ พระอาจารย์จื่อ (ลำกระจวน)",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 9.425,
-                "percent_storage": 28.18,
+                "capacity": 33.449,
+                "volume": 9.513,
+                "percent_storage": 28.44,
                 "active_storage": 0,
                 "dead_storage": 0.43,
                 "inflow": 0,
                 "outflow": 0.066,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4821,14 +4821,14 @@
                 "id": "rsv177",
                 "name": "อ่างเก็บน้ำแก่งละว้า",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 45.783,
                 "volume": 40.6,
                 "percent_storage": 88.68,
                 "active_storage": 0,
                 "dead_storage": 1.3,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4844,14 +4844,14 @@
                 "id": "rsv178",
                 "name": "อ่างเก็บน้ำห้วยยาง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 3.019,
                 "volume": 2.452,
                 "percent_storage": 81.22,
                 "active_storage": 0,
                 "dead_storage": 0.53,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4867,14 +4867,14 @@
                 "id": "rsv179",
                 "name": "อ่างเก็บน้ำหนองนาวัว",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 1.391,
                 "volume": 0.967,
                 "percent_storage": 69.52,
                 "active_storage": 0,
                 "dead_storage": 0.207,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4890,14 +4890,14 @@
                 "id": "rsv180",
                 "name": "อ่างเก็บน้ำห้วยทราย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.355,
                 "volume": 2.263,
                 "percent_storage": 96.09,
                 "active_storage": 0,
                 "dead_storage": 0.23,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4913,14 +4913,14 @@
                 "id": "rsv181",
                 "name": "อ่างเก็บน้ำหนองกรองแก้ว",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 13.586,
                 "volume": 2.47,
                 "percent_storage": 18.18,
                 "active_storage": 0,
                 "dead_storage": 4.31,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4936,14 +4936,14 @@
                 "id": "rsv182",
                 "name": "อ่างเก็บน้ำห้วยใหญ่",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 1.4,
                 "volume": 0.972,
                 "percent_storage": 69.43,
                 "active_storage": 0,
                 "dead_storage": 0.37,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4959,14 +4959,14 @@
                 "id": "rsv183",
                 "name": "อ่างเก็บน้ำละเลิงหวาย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 3.736,
                 "volume": 0.538,
                 "percent_storage": 14.4,
                 "active_storage": 0,
                 "dead_storage": 0.03,
                 "inflow": 0,
                 "outflow": 0.007,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -4982,14 +4982,14 @@
                 "id": "rsv184",
                 "name": "อ่างเก็บน้ำห้วยเตย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 5.337,
                 "volume": 4.079,
                 "percent_storage": 76.43,
                 "active_storage": 0,
                 "dead_storage": 0.03,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5005,14 +5005,14 @@
                 "id": "rsv185",
                 "name": "อ่างเก็บน้ำห้วยลอมไผ่",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 5.6,
                 "volume": 3.66,
                 "percent_storage": 65.36,
                 "active_storage": 0,
                 "dead_storage": 0.26,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5028,14 +5028,14 @@
                 "id": "rsv188",
                 "name": "อ่างเก็บน้ำโสกรวก",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 1.0,
                 "volume": 0.374,
                 "percent_storage": 37.4,
                 "active_storage": 0,
                 "dead_storage": 0.177,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5051,14 +5051,14 @@
                 "id": "rsv546",
                 "name": "อ่างเก็บน้ำ บึงละหานนา",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 16.832,
                 "volume": 6.8,
                 "percent_storage": 40.4,
                 "active_storage": 0,
                 "dead_storage": 0.934,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5074,14 +5074,14 @@
                 "id": "rsv190",
                 "name": "อ่างเก็บน้ำแก่งเลิงจาน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 7.138,
-                "percent_storage": 88.96,
+                "capacity": 8.024,
+                "volume": 7.076,
+                "percent_storage": 88.19,
                 "active_storage": 0,
                 "dead_storage": 2.275,
                 "inflow": 0,
-                "outflow": 0.063,
-                "date": "2026-12-29"
+                "outflow": 0.062,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5097,14 +5097,14 @@
                 "id": "rsv191",
                 "name": "อ่างเก็บน้ำห้วยขอนสัก",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 8.659,
                 "volume": 8.281,
                 "percent_storage": 95.63,
                 "active_storage": 0,
                 "dead_storage": 1.08,
-                "inflow": 0,
-                "outflow": 0.031,
-                "date": "2026-12-29"
+                "inflow": 0.006,
+                "outflow": 0.006,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5120,14 +5120,14 @@
                 "id": "rsv192",
                 "name": "อ่างเก็บน้ำหนองเทวราช",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.08,
-                "percent_storage": 67.25,
+                "capacity": 1.606,
+                "volume": 1.073,
+                "percent_storage": 66.81,
                 "active_storage": 0,
                 "dead_storage": 0.278,
                 "inflow": 0,
                 "outflow": 0.007,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5143,14 +5143,14 @@
                 "id": "rsv193",
                 "name": "อ่างเก็บน้ำหนองบัว",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 3.58,
                 "volume": 1.817,
                 "percent_storage": 50.75,
                 "active_storage": 0,
                 "dead_storage": 0.492,
-                "inflow": 0,
-                "outflow": 0.021,
-                "date": "2026-12-29"
+                "inflow": 0.006,
+                "outflow": 0.006,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5166,14 +5166,14 @@
                 "id": "rsv194",
                 "name": "อ่างเก็บน้ำร่องหัวช้าง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.076,
-                "percent_storage": 83.41,
+                "capacity": 1.29,
+                "volume": 1.067,
+                "percent_storage": 82.71,
                 "active_storage": 0,
                 "dead_storage": 0.759,
                 "inflow": 0,
                 "outflow": 0.009,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5189,14 +5189,14 @@
                 "id": "rsv195",
                 "name": "อ่างเก็บน้ำห้วยประดู่",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.804,
                 "volume": 1.044,
                 "percent_storage": 37.23,
                 "active_storage": 0,
                 "dead_storage": 0.04,
-                "inflow": 0,
-                "outflow": 0.01,
-                "date": "2026-12-29"
+                "inflow": 0.004,
+                "outflow": 0.004,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5212,14 +5212,14 @@
                 "id": "rsv196",
                 "name": "อ่างเก็บน้ำห้วยคะคาง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 2.736,
-                "percent_storage": 66.31,
+                "capacity": 4.126,
+                "volume": 2.718,
+                "percent_storage": 65.87,
                 "active_storage": 0,
                 "dead_storage": 0.334,
                 "inflow": 0,
                 "outflow": 0.018,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5235,14 +5235,14 @@
                 "id": "rsv197",
                 "name": "อ่างเก็บน้ำหนองกระทุ่ม",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.636,
                 "volume": 0.952,
                 "percent_storage": 36.12,
                 "active_storage": 0,
                 "dead_storage": 0.075,
-                "inflow": 0,
-                "outflow": 0.013,
-                "date": "2026-12-29"
+                "inflow": 0.004,
+                "outflow": 0.004,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5258,14 +5258,14 @@
                 "id": "rsv198",
                 "name": "อ่างเก็บน้ำหนองแกดำ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 0.933,
-                "percent_storage": 57.42,
+                "capacity": 1.625,
+                "volume": 0.925,
+                "percent_storage": 56.92,
                 "active_storage": 0,
                 "dead_storage": 0.12,
                 "inflow": 0,
                 "outflow": 0.008,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5281,14 +5281,14 @@
                 "id": "rsv199",
                 "name": "อ่างเก็บน้ำห้วยค้อ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 19.942,
-                "percent_storage": 63.64,
+                "capacity": 31.337,
+                "volume": 19.855,
+                "percent_storage": 63.36,
                 "active_storage": 0,
                 "dead_storage": 3.193,
                 "inflow": 0,
                 "outflow": 0.098,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5327,14 +5327,14 @@
                 "id": "rsv202",
                 "name": "อ่างเก็บน้ำห้วยเชียงคำ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 0.902,
-                "percent_storage": 17.8,
+                "capacity": 5.065,
+                "volume": 0.894,
+                "percent_storage": 17.65,
                 "active_storage": 0,
                 "dead_storage": 0.679,
                 "inflow": 0,
                 "outflow": 0.008,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5350,14 +5350,14 @@
                 "id": "rsv203",
                 "name": "อ่างเก็บน้ำห้วยจอกขวาง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.911,
-                "percent_storage": 62.86,
+                "capacity": 3.04,
+                "volume": 1.903,
+                "percent_storage": 62.6,
                 "active_storage": 0,
                 "dead_storage": 0.139,
                 "inflow": 0,
                 "outflow": 0.008,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5373,14 +5373,14 @@
                 "id": "rsv204",
                 "name": "อ่างเก็บน้ำหนองไฮ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.41,
-                "percent_storage": 62.83,
+                "capacity": 2.244,
+                "volume": 1.386,
+                "percent_storage": 61.76,
                 "active_storage": 0,
                 "dead_storage": 0.167,
                 "inflow": 0,
                 "outflow": 0.024,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5396,14 +5396,14 @@
                 "id": "rsv207",
                 "name": "อ่างเก็บน้ำห้วยแอ่ง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 22.297,
                 "volume": 4.64,
                 "percent_storage": 20.81,
                 "active_storage": 0,
                 "dead_storage": 0.4,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5419,14 +5419,14 @@
                 "id": "rsv208",
                 "name": "อ่างเก็บน้ำหนองหญ้าม้า",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.118,
                 "volume": 0.223,
                 "percent_storage": 10.53,
                 "active_storage": 0,
                 "dead_storage": 0.091,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5442,14 +5442,14 @@
                 "id": "rsv209",
                 "name": "อ่างเก็บน้ำธวัชชัย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 1.929,
-                "percent_storage": 38.53,
+                "capacity": 5.007,
+                "volume": 1.905,
+                "percent_storage": 38.05,
                 "active_storage": 0,
                 "dead_storage": 0.11,
                 "inflow": 0,
-                "outflow": 0,
-                "date": "2026-12-29"
+                "outflow": 0.024,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5465,14 +5465,14 @@
                 "id": "rsv210",
                 "name": "อ่างเก็บน้ำห้วยแล้ง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 4.415,
                 "volume": 0.796,
                 "percent_storage": 18.03,
                 "active_storage": 0,
                 "dead_storage": 0.185,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5488,14 +5488,14 @@
                 "id": "rsv211",
                 "name": "อ่างเก็บน้ำห้วยวังนอง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 8.086,
-                "percent_storage": 70.36,
+                "capacity": 11.492,
+                "volume": 8.04,
+                "percent_storage": 69.96,
                 "active_storage": 0,
                 "dead_storage": 0.314,
                 "inflow": 0,
-                "outflow": 0.045,
-                "date": "2026-12-29"
+                "outflow": 0.046,
+                "date": "2026-12-30"
             }
         },
         {
@@ -5511,14 +5511,14 @@
                 "id": "rsv212",
                 "name": "อ่างเก็บน้ำห้วยกุดแคน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 0.735,
-                "percent_storage": 36.82,
+                "capacity": 1.996,
+                "volume": 0.728,
+                "percent_storage": 36.47,
                 "active_storage": 0,
                 "dead_storage": 0.223,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5534,14 +5534,14 @@
                 "id": "rsv213",
                 "name": "อ่างเก็บน้ำห้วยกุดแดง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.806,
                 "volume": 2.114,
                 "percent_storage": 75.34,
                 "active_storage": 0,
                 "dead_storage": 0.268,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5557,14 +5557,14 @@
                 "id": "rsv214",
                 "name": "อ่างเก็บน้ำห้วยจานใต้",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 2.745,
-                "percent_storage": 47.37,
+                "capacity": 5.795,
+                "volume": 2.72,
+                "percent_storage": 46.94,
                 "active_storage": 0,
                 "dead_storage": 0.56,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5580,14 +5580,14 @@
                 "id": "rsv215",
                 "name": "อ่างเก็บน้ำหนองผือ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 4.177,
                 "volume": 1.61,
                 "percent_storage": 38.54,
                 "active_storage": 0,
                 "dead_storage": 1.204,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5603,14 +5603,14 @@
                 "id": "rsv217",
                 "name": "อ่างเก็บน้ำห้วยพุงใหญ่",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
-                "volume": 6.268,
-                "percent_storage": 80.36,
+                "capacity": 7.8,
+                "volume": 6.242,
+                "percent_storage": 80.03,
                 "active_storage": 0,
                 "dead_storage": 0.45,
                 "inflow": 0,
                 "outflow": 0.026,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5626,14 +5626,14 @@
                 "id": "rsv218",
                 "name": "อ่างเก็บน้ำห้วยหินชะแนน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.4,
                 "volume": 1.505,
                 "percent_storage": 62.71,
                 "active_storage": 0,
                 "dead_storage": 0.125,
                 "inflow": 0,
                 "outflow": 0.04,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5649,14 +5649,14 @@
                 "id": "rsv219",
                 "name": "อ่างเก็บน้ำห้วยผักดอก",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.8,
                 "volume": 2.367,
                 "percent_storage": 84.54,
                 "active_storage": 0,
                 "dead_storage": 0.3,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5672,14 +5672,14 @@
                 "id": "rsv220",
                 "name": "อ่างเก็บน้ำห้วยก้านเหลือง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 7.408,
                 "volume": 5.976,
                 "percent_storage": 80.67,
                 "active_storage": 0,
                 "dead_storage": 0.72,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5695,14 +5695,14 @@
                 "id": "rsv221",
                 "name": "อ่างเก็บน้ำห้วยศรีคุณ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.312,
                 "volume": 1.769,
                 "percent_storage": 76.51,
                 "active_storage": 0,
                 "dead_storage": 0.023,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5718,14 +5718,14 @@
                 "id": "rsv222",
                 "name": "อ่างเก็บน้ำบ้านดงน้อย",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 5.2,
                 "volume": 4.28,
                 "percent_storage": 82.31,
                 "active_storage": 0,
                 "dead_storage": 0.25,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5741,14 +5741,14 @@
                 "id": "rsv223",
                 "name": "อ่างเก็บน้ำห้วยแคน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 11.014,
                 "volume": 7.95,
                 "percent_storage": 72.18,
                 "active_storage": 0,
                 "dead_storage": 0.55,
                 "inflow": 0,
                 "outflow": 0.025,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5764,14 +5764,14 @@
                 "id": "rsv224",
                 "name": "อ่างเก็บน้ำห้วยส้มโฮง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 3.12,
                 "volume": 2.15,
                 "percent_storage": 68.91,
                 "active_storage": 0,
                 "dead_storage": 0.02,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5787,14 +5787,14 @@
                 "id": "rsv225",
                 "name": "อ่างเก็บน้ำบุ่งหมากโมง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.19,
                 "volume": 1.775,
                 "percent_storage": 81.05,
                 "active_storage": 0,
                 "dead_storage": 0.42,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5810,14 +5810,14 @@
                 "id": "rsv226",
                 "name": "อ่างเก็บน้ำห้วยนางออ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 3.3,
                 "volume": 2.565,
                 "percent_storage": 77.73,
                 "active_storage": 0,
                 "dead_storage": 0.45,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5833,14 +5833,14 @@
                 "id": "rsv227",
                 "name": "อ่างเก็บน้ำห้วยกกคูณ",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 2.0,
                 "volume": 1.85,
                 "percent_storage": 92.5,
                 "active_storage": 0,
                 "dead_storage": 0.08,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5856,14 +5856,14 @@
                 "id": "rsv228",
                 "name": "อ่างเก็บน้ำห้วยกะเบา",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 5.1,
                 "volume": 4.81,
                 "percent_storage": 94.31,
                 "active_storage": 0,
                 "dead_storage": 0.4,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5879,14 +5879,14 @@
                 "id": "rsv229",
                 "name": "อ่างเก็บน้ำห้วยวังม่วง",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 1.5,
                 "volume": 1.018,
                 "percent_storage": 67.87,
                 "active_storage": 0,
                 "dead_storage": 0.03,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -5902,14 +5902,14 @@
                 "id": "rsv515",
                 "name": "อ่างเก็บน้ำห้วยอ้วน",
                 "region": "ภาคตะวันออกเฉียงเหนือ",
-                "capacity": 0,
+                "capacity": 5.22,
                 "volume": 4.354,
                 "percent_storage": 83.41,
                 "active_storage": 0,
                 "dead_storage": 2.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8409,14 +8409,14 @@
                 "id": "rsv340",
                 "name": "อ่างเก็บน้ำคลองบอน",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 2.5,
                 "volume": 0.07,
                 "percent_storage": 2.8,
                 "active_storage": 0,
                 "dead_storage": 0.3,
                 "inflow": 0,
                 "outflow": 0.004,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8432,14 +8432,14 @@
                 "id": "rsv341",
                 "name": "อ่างเก็บน้ำคลองศาลทราย",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 10.0,
                 "volume": 11.143,
                 "percent_storage": 111.43,
                 "active_storage": 0,
                 "dead_storage": 1.0,
                 "inflow": 0,
                 "outflow": 0.018,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8455,14 +8455,14 @@
                 "id": "rsv342",
                 "name": "อ่างเก็บน้ำคลองพระพุทธ",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 70.511,
                 "volume": 71.124,
                 "percent_storage": 100.87,
                 "active_storage": 0,
                 "dead_storage": 0.99,
                 "inflow": 0,
                 "outflow": 0.235,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8478,14 +8478,14 @@
                 "id": "rsv516",
                 "name": "อ่างเก็บน้ำคลองประแกด",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 60.262,
                 "volume": 64.107,
                 "percent_storage": 106.38,
                 "active_storage": 0,
                 "dead_storage": 2.9,
                 "inflow": 0.389,
                 "outflow": 0.261,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8501,14 +8501,14 @@
                 "id": "rsv555",
                 "name": "อ่างเก็บน้ำ คลองหางแมว",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 80.698,
                 "volume": 78.64,
                 "percent_storage": 97.45,
                 "active_storage": 0,
                 "dead_storage": 5.7,
                 "inflow": 0.381,
                 "outflow": 0.161,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8823,14 +8823,14 @@
                 "id": "rsv354",
                 "name": "อ่างเก็บน้ำเขาอีโต้ 1",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 2.9,
                 "volume": 2.435,
                 "percent_storage": 83.97,
                 "active_storage": 0,
                 "dead_storage": 0.5,
                 "inflow": 0.077,
                 "outflow": 0.097,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8846,14 +8846,14 @@
                 "id": "rsv355",
                 "name": "อ่างเก็บน้ำทับลาน",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 2.725,
                 "volume": 2.488,
                 "percent_storage": 91.3,
                 "active_storage": 0,
                 "dead_storage": 0.5,
                 "inflow": 0,
                 "outflow": 0.006,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8869,14 +8869,14 @@
                 "id": "rsv499",
                 "name": "อ่างเก็บน้ำคลองไม้ปล้อง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 10.7,
                 "volume": 8.937,
                 "percent_storage": 83.52,
                 "active_storage": 0,
                 "dead_storage": 0.11,
                 "inflow": 0.003,
                 "outflow": 0.039,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8892,14 +8892,14 @@
                 "id": "rsv357",
                 "name": "อ่างเก็บน้ำดอกกราย",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 70.961,
-                "percent_storage": 99.39,
+                "capacity": 71.397,
+                "volume": 70.305,
+                "percent_storage": 98.47,
                 "active_storage": 0,
                 "dead_storage": 3.0,
-                "inflow": 0,
-                "outflow": 0.276,
-                "date": "2026-12-29"
+                "inflow": 0.056,
+                "outflow": 0.275,
+                "date": "2026-12-30"
             }
         },
         {
@@ -8915,14 +8915,14 @@
                 "id": "rsv358",
                 "name": "อ่างเก็บน้ำคลองระโอก",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 18.489,
-                "percent_storage": 94.09,
+                "capacity": 19.649,
+                "volume": 18.317,
+                "percent_storage": 93.22,
                 "active_storage": 0,
                 "dead_storage": 0.2,
-                "inflow": 0.017,
+                "inflow": 0,
                 "outflow": 0.017,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -8938,14 +8938,14 @@
                 "id": "rsv359",
                 "name": "อ่างเก็บน้ำคลองใหญ่",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 33.947,
-                "percent_storage": 66.82,
+                "capacity": 50.797,
+                "volume": 33.272,
+                "percent_storage": 65.5,
                 "active_storage": 0,
                 "dead_storage": 3.0,
-                "inflow": 0.185,
-                "outflow": 0.389,
-                "date": "2026-12-29"
+                "inflow": 0.099,
+                "outflow": 0.387,
+                "date": "2026-12-30"
             }
         },
         {
@@ -9122,14 +9122,14 @@
                 "id": "rsv365",
                 "name": "อ่างเก็บน้ำพระปรง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 77.39,
-                "percent_storage": 79.78,
+                "capacity": 96.998,
+                "volume": 76.89,
+                "percent_storage": 79.27,
                 "active_storage": 0,
                 "dead_storage": 4.0,
                 "inflow": 0.062,
                 "outflow": 0.522,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9145,14 +9145,14 @@
                 "id": "rsv366",
                 "name": "อ่างเก็บน้ำห้วยชัน",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 3.482,
-                "percent_storage": 87.05,
+                "capacity": 4.0,
+                "volume": 3.468,
+                "percent_storage": 86.7,
                 "active_storage": 0,
                 "dead_storage": 0.86,
                 "inflow": 0.005,
                 "outflow": 0.014,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9168,14 +9168,14 @@
                 "id": "rsv367",
                 "name": "อ่างเก็บน้ำท่ากะบาก",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 7.3,
                 "volume": 7.246,
                 "percent_storage": 99.26,
                 "active_storage": 0,
                 "dead_storage": 0.8,
                 "inflow": 0.01,
                 "outflow": 0.004,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9191,14 +9191,14 @@
                 "id": "rsv368",
                 "name": "อ่างเก็บน้ำคลองสามสิบ",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 5.775,
                 "volume": 4.738,
                 "percent_storage": 82.04,
                 "active_storage": 0,
                 "dead_storage": 0.8,
                 "inflow": 0.009,
                 "outflow": 0.005,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9214,14 +9214,14 @@
                 "id": "rsv369",
                 "name": "อ่างเก็บน้ำเขารัง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 2.515,
-                "percent_storage": 67.61,
+                "capacity": 3.72,
+                "volume": 2.504,
+                "percent_storage": 67.31,
                 "active_storage": 0,
                 "dead_storage": 0.12,
-                "inflow": 0.015,
+                "inflow": 0.004,
                 "outflow": 0.011,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9237,14 +9237,14 @@
                 "id": "rsv370",
                 "name": "อ่างเก็บน้ำคลองเกลือ",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 5.395,
-                "percent_storage": 98.09,
+                "capacity": 5.5,
+                "volume": 5.371,
+                "percent_storage": 97.65,
                 "active_storage": 0,
                 "dead_storage": 0.8,
-                "inflow": 0.004,
-                "outflow": 0,
-                "date": "2026-12-29"
+                "inflow": 0.011,
+                "outflow": 0.03,
+                "date": "2026-12-30"
             }
         },
         {
@@ -9260,14 +9260,14 @@
                 "id": "rsv371",
                 "name": "อ่างเก็บน้ำช่องกล่ำล่าง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 2.008,
-                "percent_storage": 91.27,
+                "capacity": 2.2,
+                "volume": 2.002,
+                "percent_storage": 91.0,
                 "active_storage": 0,
                 "dead_storage": 0.2,
                 "inflow": 0,
                 "outflow": 0.001,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9283,14 +9283,14 @@
                 "id": "rsv372",
                 "name": "อ่างเก็บน้ำห้วยเขาดิน",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
+                "capacity": 1.4,
                 "volume": 0.585,
                 "percent_storage": 41.79,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0.001,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9306,14 +9306,14 @@
                 "id": "rsv373",
                 "name": "อ่างเก็บน้ำห้วยยาง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 22.95,
-                "percent_storage": 38.25,
+                "capacity": 60.005,
+                "volume": 22.88,
+                "percent_storage": 38.13,
                 "active_storage": 0,
                 "dead_storage": 4.0,
-                "inflow": 0.027,
+                "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9329,14 +9329,14 @@
                 "id": "rsv374",
                 "name": "อ่างเก็บน้ำห้วยตะเคียน",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 4.711,
-                "percent_storage": 47.11,
+                "capacity": 10.0,
+                "volume": 4.685,
+                "percent_storage": 46.85,
                 "active_storage": 0,
                 "dead_storage": 0.2,
-                "inflow": 0.008,
+                "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9352,14 +9352,14 @@
                 "id": "rsv375",
                 "name": "อ่างเก็บน้ำคลองส้มป่อย",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 0.812,
-                "percent_storage": 45.11,
+                "capacity": 1.8,
+                "volume": 0.806,
+                "percent_storage": 44.78,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9375,14 +9375,14 @@
                 "id": "rsv379",
                 "name": "อ่างเก็บน้ำคลองตาด้วง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 0.53,
-                "percent_storage": 29.44,
+                "capacity": 1.8,
+                "volume": 0.527,
+                "percent_storage": 29.28,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9398,14 +9398,14 @@
                 "id": "rsv496",
                 "name": "อ่างเก็บน้ำคลองพระสะทึง",
                 "region": "ภาคตะวันออก",
-                "capacity": 0,
-                "volume": 57.596,
-                "percent_storage": 88.61,
+                "capacity": 65.003,
+                "volume": 57.073,
+                "percent_storage": 87.8,
                 "active_storage": 0,
                 "dead_storage": 4.0,
                 "inflow": 0.019,
                 "outflow": 0.5,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9559,14 +9559,14 @@
                 "id": "rsv67",
                 "name": "อ่างเก็บน้ำคลองเฉลียงลับ",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 7.85,
                 "volume": 7.854,
                 "percent_storage": 100.05,
                 "active_storage": 0,
                 "dead_storage": 0.7,
                 "inflow": 0.02,
                 "outflow": 0.02,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9582,14 +9582,14 @@
                 "id": "rsv68",
                 "name": "อ่างเก็บน้ำห้วยขอนแก่น",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 33.221,
                 "volume": 35.46,
                 "percent_storage": 106.74,
                 "active_storage": 0,
                 "dead_storage": 3.22,
                 "inflow": 0.122,
                 "outflow": 0.122,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9605,14 +9605,14 @@
                 "id": "rsv69",
                 "name": "อ่างเก็บน้ำห้วยป่าแดง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 18.74,
                 "volume": 15.824,
                 "percent_storage": 84.44,
                 "active_storage": 0,
                 "dead_storage": 1.7,
                 "inflow": 0,
                 "outflow": 0.021,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9628,14 +9628,14 @@
                 "id": "rsv70",
                 "name": "อ่างเก็บน้ำห้วยป่าเลา",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 8.4,
                 "volume": 6.205,
                 "percent_storage": 73.87,
                 "active_storage": 0,
                 "dead_storage": 0.184,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9651,14 +9651,14 @@
                 "id": "rsv472",
                 "name": "อ่างเก็บน้ำน้ำก้อ",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 20.58,
                 "volume": 20.358,
                 "percent_storage": 98.92,
                 "active_storage": 0,
                 "dead_storage": 0.812,
                 "inflow": 0,
                 "outflow": 0.031,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9674,14 +9674,14 @@
                 "id": "rsv473",
                 "name": "อ่างเก็บน้ำห้วยใหญ่",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 13.25,
                 "volume": 13.25,
                 "percent_storage": 100.0,
                 "active_storage": 0,
                 "dead_storage": 1.0,
                 "inflow": 0.006,
                 "outflow": 0.006,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9697,14 +9697,14 @@
                 "id": "rsv474",
                 "name": "อ่างเก็บน้ำห้วยนา",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 5.65,
                 "volume": 5.665,
                 "percent_storage": 100.27,
                 "active_storage": 0,
                 "dead_storage": 0.6,
                 "inflow": 0.044,
                 "outflow": 0.044,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9720,14 +9720,14 @@
                 "id": "rsv475",
                 "name": "อ่างเก็บน้ำคลองลำกง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 48.515,
                 "volume": 45.924,
                 "percent_storage": 94.66,
                 "active_storage": 0,
                 "dead_storage": 7.548,
                 "inflow": 0.058,
                 "outflow": 0.058,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9743,14 +9743,14 @@
                 "id": "rsv476",
                 "name": "อ่างเก็บน้ำห้วยน้ำชุนใหญ่",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 7.52,
                 "volume": 3.302,
                 "percent_storage": 43.91,
                 "active_storage": 0,
                 "dead_storage": 0.64,
                 "inflow": 0,
                 "outflow": 0.012,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9766,14 +9766,14 @@
                 "id": "rsv477",
                 "name": "อ่างเก็บน้ำห้วยเล็ง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 17.2,
                 "volume": 15.341,
                 "percent_storage": 89.19,
                 "active_storage": 0,
                 "dead_storage": 0.8,
                 "inflow": 0,
                 "outflow": 0.131,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9789,14 +9789,14 @@
                 "id": "rsv506",
                 "name": "อ่างเก็บน้ำห้วยท่าพล",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 12.82,
                 "volume": 4.887,
                 "percent_storage": 38.12,
                 "active_storage": 0,
                 "dead_storage": 1.013,
                 "inflow": 0,
                 "outflow": 0.006,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -9812,14 +9812,14 @@
                 "id": "rsv389",
                 "name": "อ่างเก็บน้ำห้วยขุนแก้ว",
                 "region": "ภาคกลาง",
-                "capacity": 0,
-                "volume": 36.89,
-                "percent_storage": 70.94,
+                "capacity": 52.003,
+                "volume": 35.95,
+                "percent_storage": 69.13,
                 "active_storage": 0,
                 "dead_storage": 2.17,
                 "inflow": 0,
-                "outflow": 0,
-                "date": "2026-12-29"
+                "outflow": 0.16,
+                "date": "2026-12-30"
             }
         },
         {
@@ -9835,14 +9835,14 @@
                 "id": "rsv529",
                 "name": "อ่างเก็บน้ำวังร่มเกล้า",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 4.64,
                 "volume": 5.715,
                 "percent_storage": 123.17,
                 "active_storage": 0,
                 "dead_storage": 0.63,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10042,14 +10042,14 @@
                 "id": "rsv397",
                 "name": "อ่างเก็บน้ำบ้านดง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 3.18,
                 "volume": 3.22,
                 "percent_storage": 101.26,
                 "active_storage": 0,
                 "dead_storage": 0.25,
                 "inflow": 0.09,
                 "outflow": 0.12,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10065,14 +10065,14 @@
                 "id": "rsv398",
                 "name": "อ่างเก็บน้ำคลองเพรียว",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 5.76,
                 "volume": 6.05,
                 "percent_storage": 105.03,
                 "active_storage": 0,
                 "dead_storage": 2.05,
                 "inflow": 0.1,
                 "outflow": 0.1,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10088,14 +10088,14 @@
                 "id": "rsv399",
                 "name": "อ่างเก็บน้ำห้วยหินขาว",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 1.1,
                 "volume": 1.09,
                 "percent_storage": 99.09,
                 "active_storage": 0,
                 "dead_storage": 0.97,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10111,14 +10111,14 @@
                 "id": "rsv470",
                 "name": "อ่างเก็บน้ำมวกเหล็ก",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 60.998,
                 "volume": 62.45,
                 "percent_storage": 102.38,
                 "active_storage": 0,
                 "dead_storage": 1.1,
                 "inflow": 0.29,
                 "outflow": 0.29,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10134,14 +10134,14 @@
                 "id": "rsv401",
                 "name": "อ่างเก็บน้ำห้วยท่าเดื่อ",
                 "region": "ภาคกลาง",
-                "capacity": 0,
-                "volume": 2.744,
-                "percent_storage": 98.0,
+                "capacity": 2.8,
+                "volume": 2.74,
+                "percent_storage": 97.86,
                 "active_storage": 0,
                 "dead_storage": 0.2,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10157,14 +10157,14 @@
                 "id": "rsv484",
                 "name": "อ่างเก็บน้ำห้วยยาง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 1.6,
                 "volume": 1.6,
                 "percent_storage": 100.0,
                 "active_storage": 0,
                 "dead_storage": 0.15,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10180,14 +10180,14 @@
                 "id": "rsv527",
                 "name": "อ่างเก็บน้ำห้วยหนองโรง",
                 "region": "ภาคกลาง",
-                "capacity": 0,
+                "capacity": 14.0,
                 "volume": 14.399,
                 "percent_storage": 102.85,
                 "active_storage": 0,
                 "dead_storage": 0.85,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10410,14 +10410,14 @@
                 "id": "rsv410",
                 "name": "อ่างเก็บน้ำห้วยสามเขา",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 3.4,
                 "volume": 1.349,
                 "percent_storage": 39.68,
                 "active_storage": 0,
                 "dead_storage": 0.12,
                 "inflow": 0,
                 "outflow": 0.003,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10433,14 +10433,14 @@
                 "id": "rsv411",
                 "name": "อ่างเก็บน้ำห้วยสงสัย",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 4.054,
                 "volume": 3.163,
                 "percent_storage": 78.02,
                 "active_storage": 0,
                 "dead_storage": 0.4,
                 "inflow": 0,
                 "outflow": 0.007,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10456,14 +10456,14 @@
                 "id": "rsv412",
                 "name": "อ่างเก็บน้ำห้วยทราย",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 1.95,
                 "volume": 1.075,
                 "percent_storage": 55.13,
                 "active_storage": 0,
                 "dead_storage": 0.04,
                 "inflow": 0,
                 "outflow": 0.008,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10479,14 +10479,14 @@
                 "id": "rsv413",
                 "name": "อ่างเก็บน้ำทุ่งขาม",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 8.0,
                 "volume": 3.816,
                 "percent_storage": 47.7,
                 "active_storage": 0,
                 "dead_storage": 0.61,
                 "inflow": 0,
                 "outflow": 0.002,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10502,14 +10502,14 @@
                 "id": "rsv414",
                 "name": "อ่างเก็บน้ำห้วยตะแปด",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 4.0,
                 "volume": 0.404,
                 "percent_storage": 10.1,
                 "active_storage": 0,
                 "dead_storage": 0.13,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10527,7 +10527,7 @@
                 "region": "ภาคใต้",
                 "capacity": 0,
                 "volume": 0,
-                "percent_storage": 0,
+                "percent_storage": 0.0,
                 "active_storage": 0,
                 "dead_storage": 0.22,
                 "inflow": 0,
@@ -10548,14 +10548,14 @@
                 "id": "rsv421",
                 "name": "อ่างเก็บน้ำแม่ประจันต์",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 42.201,
                 "volume": 32.271,
                 "percent_storage": 76.47,
                 "active_storage": 0,
                 "dead_storage": 2.04,
                 "inflow": 0.121,
                 "outflow": 0.173,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -10571,14 +10571,14 @@
                 "id": "rsv467",
                 "name": "อ่างเก็บน้ำห้วยผาก",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 27.501,
                 "volume": 19.344,
                 "percent_storage": 70.34,
                 "active_storage": 0,
                 "dead_storage": 3.0,
                 "inflow": 0.009,
                 "outflow": 0.043,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11215,14 +11215,14 @@
                 "id": "rsv482",
                 "name": "อ่างเก็บน้ำคลองหัวช้าง",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 30.001,
                 "volume": 23.83,
                 "percent_storage": 79.43,
                 "active_storage": 0,
                 "dead_storage": 0.55,
                 "inflow": 0.1,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11238,14 +11238,14 @@
                 "id": "rsv443",
                 "name": "อ่างเก็บน้ำคลองจำไหร",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 6.0,
                 "volume": 3.32,
                 "percent_storage": 55.33,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0.02,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11261,14 +11261,14 @@
                 "id": "rsv444",
                 "name": "อ่างเก็บน้ำคลองหลา",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 21.42,
                 "volume": 10.8,
                 "percent_storage": 50.42,
                 "active_storage": 0,
                 "dead_storage": 0.305,
                 "inflow": 0.121,
                 "outflow": 0.041,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11284,14 +11284,14 @@
                 "id": "rsv445",
                 "name": "อ่างเก็บน้ำคลองสะเดา",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 56.739,
                 "volume": 31.995,
                 "percent_storage": 56.39,
                 "active_storage": 0,
                 "dead_storage": 1.556,
                 "inflow": 0.077,
                 "outflow": 0.077,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11307,14 +11307,14 @@
                 "id": "rsv446",
                 "name": "อ่างเก็บน้ำบางทรายนวล",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 2.19,
                 "volume": 1.827,
                 "percent_storage": 83.42,
                 "active_storage": 0,
                 "dead_storage": 0.1,
                 "inflow": 0,
                 "outflow": 0,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11330,14 +11330,14 @@
                 "id": "rsv447",
                 "name": "อ่างเก็บน้ำคลองสวนหนัง",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 1.29,
                 "volume": 1.29,
                 "percent_storage": 100.0,
                 "active_storage": 0,
                 "dead_storage": 0.21,
                 "inflow": 0.023,
                 "outflow": 0.023,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11353,14 +11353,14 @@
                 "id": "rsv448",
                 "name": "อ่างเก็บน้ำใกล้บ้าน",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 3.73,
                 "volume": 1.01,
                 "percent_storage": 27.08,
                 "active_storage": 0,
                 "dead_storage": 0.05,
                 "inflow": 0.012,
                 "outflow": 0.012,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
@@ -11376,14 +11376,14 @@
                 "id": "rsv509",
                 "name": "อ่างเก็บน้ำบ้านไบก์ (บ้านไบ้)",
                 "region": "ภาคใต้",
-                "capacity": 0,
+                "capacity": 1.2,
                 "volume": 0.148,
                 "percent_storage": 12.33,
                 "active_storage": 0,
                 "dead_storage": 0.03,
                 "inflow": 0.002,
                 "outflow": 0.004,
-                "date": "2026-12-29"
+                "date": "2026-12-30"
             }
         },
         {
